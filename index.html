@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Kings Cut – Barbería Profesional</title>
+  <meta name="description" content="Barbería premium en Asunción. Cortes, barba y tratamientos. Reservá tu turno por WhatsApp."/>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <!-- Bootstrap Grid + Utilities -->
+  <link href="css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     NAVBAR — Logo izquierda · Links derecha · Mobile OK
+════════════════════════════════════════════════════════════ -->
+<nav class="navbar">
+  <div class="navbar-inner">
+
+    <!-- Logo: extremo izquierdo -->
+    <a href="index.html" class="logo-text">
+      <span class="logo-scissors">✂</span>
+      The <span>Kings</span> Cut
+    </a>
+
+    <!-- Hamburguesa: solo visible en mobile, extremo derecho -->
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- Links desktop: extremo derecho. En mobile: panel desplegable -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#opiniones">Opiniones</a></li>
+      <li><a href="#ubicacion">Ubicación</a></li>
+      <li>
+        <a href="https://wa.me/595991211207?text=Hola!%20Quiero%20reservar%20un%20turno%20%E2%9C%82%EF%B8%8F"
+           class="btn-nav-reserva" target="_blank" rel="noopener">
+          <i class="bi bi-whatsapp"></i> Reservar Turno
+        </a>
+      </li>
+    </ul>
+
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════════════════ -->
+<section class="hero" id="inicio">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="container py-5">
+    <div class="row align-items-center gy-5">
+      <!-- Texto -->
+      <div class="col-lg-6 hero-content">
+        <div class="hero-badge">✂ Barbería Premium desde 2008</div>
+        <h1>
+          El Arte del<br/>
+          <em>Corte Perfecto</em>
+        </h1>
+        <p class="hero-desc">
+          Barberos certificados, productos de primera línea y un ambiente exclusivo para hombres que cuidan su imagen. Cada visita, una experiencia.
+        </p>
+        <div class="hero-ctas">
+          <a href="https://wa.me/595991211207?text=Hola!%20Quiero%20reservar%20un%20turno%20%E2%9C%82%EF%B8%8F"
+             class="btn-gold" target="_blank" rel="noopener">
+            <i class="bi bi-whatsapp"></i> Reservar mi turno
+          </a>
+          <a href="catalogo.pdf" download class="btn-outline-gold">
+            <i class="bi bi-file-earmark-pdf"></i> Ver catálogo PDF
+          </a>
+        </div>
+      </div>
+
+      <!-- Imagen lateral -->
+      <div class="col-lg-5 offset-lg-1 d-none d-lg-block">
+        <div class="hero-img-wrap">
+          <div class="hero-img-frame">
+            <img
+              src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&q=85"
+              alt="Barbero profesional trabajando"
+              loading="eager"
+            />
+            <div class="hero-img-badge">
+              <span class="badge-num" data-count="8500">0</span>
+              <span class="badge-label">Cortes realizados</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-wave"></div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     STATS STRIP
+════════════════════════════════════════════════════════════ -->
+<section class="stats-strip">
+  <div class="container">
+    <div class="row justify-content-center align-items-stretch g-0">
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <span class="stat-num" data-count="15"><span class="stat-suffix">+</span></span>
+          <span class="stat-label">Años de experiencia</span>
+        </div>
+      </div>
+      <div class="col-1 d-none d-md-block">
+        <div class="stat-divider" style="height:80px;"></div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <span class="stat-num" data-count="8500"></span>
+          <span class="stat-label">Cortes realizados</span>
+        </div>
+      </div>
+      <div class="col-1 d-none d-md-block">
+        <div class="stat-divider" style="height:80px;"></div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <span class="stat-num" data-count="4"><span class="stat-suffix"> ★</span></span>
+          <span class="stat-label">Barberos expertos</span>
+        </div>
+      </div>
+      <div class="col-1 d-none d-md-block">
+        <div class="stat-divider" style="height:80px;"></div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <span class="stat-num" data-count="98"></span>
+          <span class="stat-label">% clientes satisfechos</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SERVICIOS
+════════════════════════════════════════════════════════════ -->
+<section class="services-section section-pad" id="servicios">
+  <div class="container">
+    <div class="row align-items-end mb-5">
+      <div class="col-lg-6">
+        <span class="section-label">Lo que hacemos</span>
+        <h2 class="section-title">Nuestros <em>Servicios</em></h2>
+        <p class="section-sub">Cada servicio está diseñado para que salgas sintiéndote en tu mejor versión.</p>
+      </div>
+      <div class="col-lg-6 text-lg-end mt-3 mt-lg-0">
+        <a href="catalogo.pdf" download class="btn-outline-gold">
+          <i class="bi bi-file-earmark-pdf-fill"></i> Catálogo completo PDF
+        </a>
+      </div>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Corte Clásico -->
+      <div class="col-sm-6 col-xl-4 fade-up" data-delay="0">
+        <div class="service-card">
+          <span class="service-icon">✂</span>
+          <h3 class="service-name">Corte Clásico</h3>
+          <p class="service-desc">Corte tradicional con tijera y máquina, contornos definidos y acabado impecable con productos premium.</p>
+          <div class="service-footer">
+            <div class="service-meta">
+              <div class="service-price">₲ 45.000 <small>/ visita</small></div>
+              <div class="service-duration"><i class="bi bi-clock"></i>45 minutos</div>
+            </div>
+            <a href="https://wa.me/595991211207?text=Hola!%20Quiero%20reservar%20un%20*Corte%20Cl%C3%A1sico*%20%E2%9C%82%EF%B8%8F"
+               class="btn-reservar" target="_blank" rel="noopener">
+              <i class="bi bi-whatsapp"></i> Reservar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Corte + Degradado (Popular) -->
+      <div class="col-sm-6 col-xl-4 fade-up" data-delay="80">
+        <div class="service-card">
+          <span class="badge-popular">Popular</span>
+          <span class="service-icon">⚡</span>
+          <h3 class="service-name">Corte + Degradado</h3>
+          <p class="service-desc">Fade o degradado diseñado a medida. Bordes definidos con navaja y acabado con cera o pomada de tu elección.</p>
+          <div class="service-footer">
+            <div class="service-meta">
+              <div class="service-price">₲ 58.000 <small>/ visita</small></div>
+              <div class="service-duration"><i class="bi bi-clock"></i>55 minutos</div>
+            </div>
+            <a href="https://wa.me/595991211207?text=Hola!%20Quiero%20reservar%20*Corte%20%2B%20Degradado*%20%E2%9C%82%EF%B8%8F"
+               class="btn-reservar" target="_blank" rel="noopener">
+              <i class="bi bi-whatsapp"></i> Reservar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barba + Corte Combo -->
+      <div class="col-sm-6 col-xl-4 fade-up" data-delay="160">
+        <div class="service-card">
+          <span class="service-icon">🧔</span>
+          <h3 class="service-name">Corte + Barba Combo</h3>
+          <p class="service-desc">El combo definitivo: corte completo con degradado más arreglo y definición de barba con aceites hidratantes.</p>
+          <div class="service-footer">
+            <div class="service-meta">
+              <div class="service-price">₲ 80.000 <small>/ visita</small></div>
+              <div class="service-duration"><i class="bi bi-clock"></i>80 minutos</div>
+            </div>
+            <a href="https://wa.me/595991211207?text=Hola!%20Quiero%20reservar%20el%20*Combo%20Corte%20%2B%20Barba*%20%E2%9C%82%EF%B8%8F"
+               class="btn-reservar" target="_blank" rel="noopener">
+              <i class="bi bi-whatsapp"></i> Reservar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Afeitado Clásico -->
+      <div class="col-sm-6 col-xl-4 fade-up" data-delay="0">
+        <div class="service-card">
+          <span class="service-icon">🪒</span>
+          <h3 class="service-name">Afeitado Clásico</h3>
+          <p class="service-desc">Afeitado completo con toalla caliente, navaja artesanal y crema de afeitado premium. Experiencia de lujo.</p>
+          <div class="service-footer">
+            <div class="service-meta">
+              <div class="service-price">₲ 38.000 <small>/ visita</small></div>
+              <div class="service-duration"><i class="bi bi-clock"></i>35 minutos</div>
+            </div>
+            <a href="https://wa.me/595991211207?text=Hola!%20Quiero%20reservar%20un%20*Afeitado%20Cl%C3%A1sico*%20%E2%9C%82%EF%B8%8F"
+               class="btn-reservar" target="_blank" rel="noopener">
+              <i class="bi bi-whatsapp"></i> Reservar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hidratación Capilar -->
+      <div class="col-sm-6 col-xl-4 fade-up" data-delay="80">
+        <div class="service-card">
+          <span class="service-icon">💆</span>
+          <h3 class="service-name">Tratamiento Capilar</h3>
+          <p class="service-desc">Mascarilla nutritiva con masaje de cuero cabelludo. Fortalece el cabello y estimula el crecimiento.</p>
+          <div class="service-footer">
+            <div class="service-meta">
+              <div class="service-price">₲ 40.000 <small>/ visita</small></div>
+              <div class="service-duration"><i class="bi bi-clock"></i>30 minutos</div>
+            </div>
+            <a href="https://wa.me/595991211207?text=Hola!%20Quiero%20reservar%20un%20*Tratamiento%20Capilar*%20%E2%9C%82%EF%B8%8F"
+               class="btn-reservar" target="_blank" rel="noopener">
+              <i class="bi bi-whatsapp"></i> Reservar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pack VIP -->
+      <div class="col-sm-6 col-xl-4 fade-up" data-delay="160">
+        <div class="service-card">
+          <span class="badge-popular" style="background:var(--gold-dark);">VIP</span>
+          <span class="service-icon">👑</span>
+          <h3 class="service-name">Pack VIP Mensual</h3>
+          <p class="service-desc">4 cortes al mes + arreglo de barba ilimitado. Tarjeta de cliente fiel con beneficios exclusivos.</p>
+          <div class="service-footer">
+            <div class="service-meta">
+              <div class="service-price">₲ 280.000 <small>/ mes</small></div>
+              <div class="service-duration"><i class="bi bi-calendar-check"></i>Mensual</div>
+            </div>
+            <a href="https://wa.me/595991211207?text=Hola!%20Quiero%20info%20del%20*Pack%20VIP%20Mensual*%20%F0%9F%91%91"
+               class="btn-reservar" target="_blank" rel="noopener">
+              <i class="bi bi-whatsapp"></i> Consultar
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row servicios -->
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     POR QUÉ ELEGIRNOS
+════════════════════════════════════════════════════════════ -->
+<section class="why-section section-pad bg-black">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">Nuestra diferencia</span>
+      <h2 class="section-title">¿Por qué elegirnos?</h2>
+    </div>
+    <div class="row g-4 justify-content-center">
+
+      <div class="col-sm-6 col-lg-4 fade-up" data-delay="0">
+        <div class="why-card">
+          <div class="why-icon">✂</div>
+          <h4>Barberos Certificados</h4>
+          <p>Nuestro equipo se capacita constantemente en las últimas técnicas y tendencias internacionales del corte masculino.</p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up" data-delay="100">
+        <div class="why-card">
+          <div class="why-icon">🧴</div>
+          <h4>Productos Premium</h4>
+          <p>Solo usamos marcas de primera línea: American Crew, Layrite, Uppercut Deluxe y aceites naturales para barba.</p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up" data-delay="200">
+        <div class="why-card">
+          <div class="why-icon">📱</div>
+          <h4>Reserva Instantánea</h4>
+          <p>Sin esperas. Coordiná tu turno por WhatsApp en segundos y llegá a la hora exacta que te queda bien.</p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up" data-delay="0">
+        <div class="why-card">
+          <div class="why-icon">🏆</div>
+          <h4>15 Años de Trayectoria</h4>
+          <p>Somos referentes en Asunción. Más de 8.500 cortes realizados avalan nuestra experiencia y dedicación.</p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up" data-delay="100">
+        <div class="why-card">
+          <div class="why-icon">🎁</div>
+          <h4>Gift Cards Disponibles</h4>
+          <p>Regalá una experiencia premium. Gift cards para cualquier servicio, perfectas para cumpleaños o fechas especiales.</p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 fade-up" data-delay="200">
+        <div class="why-card">
+          <div class="why-icon">♻</div>
+          <h4>Higiene Impecable</h4>
+          <p>Instrumentos esterilizados entre cada cliente, toallas de un solo uso y protocolos de limpieza estrictos.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     GALERÍA
+════════════════════════════════════════════════════════════ -->
+<section class="gallery-section section-pad" id="galeria">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">Nuestros trabajos</span>
+      <h2 class="section-title">La <em>Galería</em></h2>
+      <p class="section-sub mx-auto">Cada corte es único. Estos son algunos de los trabajos que nos enorgullecen.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=700&q=85" alt="Corte degradado"/>
+        <div class="gallery-overlay"><span>En Acción</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=500&q=80" alt="Arreglo de barba"/>
+        <div class="gallery-overlay"><span>Degradado</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=500&q=80" alt="Afeitado clásico"/>
+        <div class="gallery-overlay"><span>El local</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?w=500&q=80" alt="Interior barbería"/>
+        <div class="gallery-overlay"><span>En Acción</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=500&q=80" alt="Barbero en acción"/>
+        <div class="gallery-overlay"><span>Afeitado</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     RESEÑAS
+════════════════════════════════════════════════════════════ -->
+<section class="reviews-section section-pad" id="opiniones">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">Lo que dicen</span>
+      <h2 class="section-title">Opiniones <em>Reales</em></h2>
+      <p class="section-sub mx-auto">Más de 400 reseñas en Google · Promedio ⭐ 4,9 / 5</p>
+    </div>
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4 fade-up" data-delay="0">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"</div>
+          <p class="review-text">El mejor lugar para cortarse el pelo en Asunción, sin dudas. El barbero entiende exactamente lo que querés con solo describirlo. El fade quedó perfecto.</p>
+          <div class="review-author">
+            <div class="review-avatar">MR</div>
+            <div>
+              <div class="review-name">Matías R.</div>
+              <div class="review-since">Cliente desde 2021</div>
+            </div>
+            <div class="review-platform"><i class="bi bi-google" style="color:#4285F4;"></i> Google</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up" data-delay="100">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"</div>
+          <p class="review-text">Reservé por WhatsApp y en dos mensajes ya tenía mi turno. Llegué, me atendieron al instante, el ambiente es increíble. El pack novio fue una experiencia 10.</p>
+          <div class="review-author">
+            <div class="review-avatar">DS</div>
+            <div>
+              <div class="review-name">Diego S.</div>
+              <div class="review-since">Cliente desde 2023</div>
+            </div>
+            <div class="review-platform"><i class="bi bi-google" style="color:#4285F4;"></i> Google</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up" data-delay="200">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"</div>
+          <p class="review-text">Llevo 3 años viniendo cada mes. Nunca me fui decepcionado. El tratamiento capilar es otra dimensión y los productos que usan se notan de calidad real.</p>
+          <div class="review-author">
+            <div class="review-avatar">LG</div>
+            <div>
+              <div class="review-name">Lucas G.</div>
+              <div class="review-since">Cliente desde 2020</div>
+            </div>
+            <div class="review-platform"><i class="bi bi-google" style="color:#4285F4;"></i> Google</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up" data-delay="0">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"</div>
+          <p class="review-text">Fui con mi hijo de 8 años y fue increíble. El barbero tuvo una paciencia enorme. El nene salió feliz y con el corte que él mismo pidió. ¡Volvemos siempre!</p>
+          <div class="review-author">
+            <div class="review-avatar">AP</div>
+            <div>
+              <div class="review-name">Andrés P.</div>
+              <div class="review-since">Cliente desde 2022</div>
+            </div>
+            <div class="review-platform"><i class="bi bi-google" style="color:#4285F4;"></i> Google</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up" data-delay="100">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"</div>
+          <p class="review-text">El afeitado con navaja fue una experiencia que no había tenido nunca. La toalla caliente, el masaje, el resultado... definitivamente el mejor regalo que me hice.</p>
+          <div class="review-author">
+            <div class="review-avatar">FV</div>
+            <div>
+              <div class="review-name">Fernando V.</div>
+              <div class="review-since">Cliente desde 2024</div>
+            </div>
+            <div class="review-platform"><i class="bi bi-google" style="color:#4285F4;"></i> Google</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 fade-up" data-delay="200">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-quote">"</div>
+          <p class="review-text">Me contaron de The Kings Cut por un amigo y superó todas mis expectativas. El local es hermoso, el equipo es profesional y los precios son muy razonables.</p>
+          <div class="review-author">
+            <div class="review-avatar">CR</div>
+            <div>
+              <div class="review-name">Carlos R.</div>
+              <div class="review-since">Cliente desde 2023</div>
+            </div>
+            <div class="review-platform"><i class="bi bi-google" style="color:#4285F4;"></i> Google</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row reseñas -->
+
+    <div class="text-center mt-5">
+      <a href="https://g.page/r/thekingscut/review" target="_blank" rel="noopener" class="btn-outline-gold">
+        <i class="bi bi-google"></i> Dejanos tu reseña
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     UBICACIÓN + HORARIOS
+════════════════════════════════════════════════════════════ -->
+<section class="location-section section-pad" id="ubicacion">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">Encontranos</span>
+      <h2 class="section-title">Dónde <em>Estamos</em></h2>
+    </div>
+
+    <div class="row g-4 align-items-start">
+      <!-- Mapa -->
+      <div class="col-lg-7 fade-up">
+        <div class="map-frame">
+          <div class="map-pin">📍</div>
+          <div class="map-name">The Kings Cut</div>
+          <div class="map-address">Av. Constitución 456, Villa Morra, Asunción</div>
+          <a href="https://maps.google.com/?q=Villa+Morra+Asuncion" target="_blank" rel="noopener" class="btn-maps">
+            <i class="bi bi-map-fill"></i> Ver en Google Maps
+          </a>
+        </div>
+      </div>
+
+      <!-- Horarios -->
+      <div class="col-lg-5 fade-up" data-delay="100" id="horarios">
+        <div class="hours-box">
+          <h3 class="gold">Horarios</h3>
+
+          <div class="hours-row"><span class="hours-day">Lunes</span>       <span class="hours-time closed">Cerrado</span></div>
+          <div class="hours-row"><span class="hours-day">Martes</span>      <span class="hours-time">09:00 – 19:00</span></div>
+          <div class="hours-row"><span class="hours-day">Miércoles</span>   <span class="hours-time">09:00 – 19:00</span></div>
+          <div class="hours-row"><span class="hours-day">Jueves</span>      <span class="hours-time">09:00 – 20:00</span></div>
+          <div class="hours-row"><span class="hours-day">Viernes</span>     <span class="hours-time">09:00 – 20:00</span></div>
+          <div class="hours-row"><span class="hours-day">Sábado</span>      <span class="hours-time">08:00 – 18:00</span></div>
+          <div class="hours-row"><span class="hours-day">Domingo</span>     <span class="hours-time closed">Cerrado</span></div>
+
+          <div class="status-box">
+            ✂ ¡Abiertos ahora! Turnos disponibles hoy.
+          </div>
+
+          <a href="https://wa.me/595991211207?text=Hola!%20Quiero%20reservar%20un%20turno%20%E2%9C%82%EF%B8%8F"
+             class="btn-wa-full" target="_blank" rel="noopener">
+            <i class="bi bi-whatsapp" style="font-size:1.1rem;"></i>
+            Reservar mi turno ahora
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <!-- Marca -->
+      <div class="col-lg-4">
+        <div class="footer-logo logo-text">✂ The <span>Kings</span> Cut</div>
+        <p class="footer-desc mt-2">Barbería profesional en Asunción. Donde cada corte es una obra de arte y cada cliente es un rey.</p>
+      </div>
+      <!-- Links -->
+      <div class="col-sm-6 col-lg-2 offset-lg-1">
+        <div class="footer-heading">Navegación</div>
+        <ul class="footer-links">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#opiniones">Opiniones</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+          <li><a href="catalogo.pdf" download>Catálogo PDF</a></li>
+        </ul>
+      </div>
+      <!-- Servicios rápido -->
+      <div class="col-sm-6 col-lg-2">
+        <div class="footer-heading">Servicios</div>
+        <ul class="footer-links">
+          <li><a href="#servicios">Corte Clásico</a></li>
+          <li><a href="#servicios">Fade / Degradado</a></li>
+          <li><a href="#servicios">Arreglo de Barba</a></li>
+          <li><a href="#servicios">Afeitado con Navaja</a></li>
+          <li><a href="#servicios">Pack VIP Mensual</a></li>
+        </ul>
+      </div>
+      <!-- Contacto -->
+      <div class="col-lg-3">
+        <div class="footer-heading">Contacto</div>
+        <div class="footer-contact">
+          <p><i class="bi bi-geo-alt-fill"></i> Av. Constitución 456, Villa Morra, Asunción</p>
+          <p><i class="bi bi-whatsapp"></i> 0991 211 207</p>
+          <p><i class="bi bi-clock-fill"></i> Mar–Vie: 9:00–20:00 · Sáb: 8:00–18:00</p>
+          <p><i class="bi bi-instagram"></i> @thekingscut.py</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2025 <strong>The Kings Cut</strong> · Demo – precios ilustrativos</span>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+        <a href="https://wa.me/595991211207" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Botón flotante WhatsApp (solo móvil) -->
+<a href="https://wa.me/595991211207?text=Hola!%20Quiero%20reservar%20un%20turno%20%E2%9C%82%EF%B8%8F"
+   class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Reservar por WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<!-- Lógica propia -->
+<script src="js/main.js"></script>
+</body>
+</html>
